@@ -137,3 +137,65 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+dist/
+build/
+coverage/
+.env
+*.log
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+out/
+build/
+bin/
+*.iml
+.idea/
+.gradle/
+build.gradle
+settings.gradle
+dependency-reduced-pom.xml
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+dist/
+build/
+*.log
+.pytest_cache/
+.coverage
+coverage.xml
+*.cover
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# General
+.DS_Store
+*.swp
+*~
+.vscode/
+*.bak
+*.tmp
